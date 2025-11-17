@@ -20,7 +20,7 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python&theme=dark" />
-  <img src="https://github.com/marclelijveld/Power-BI-Icons/blob/main/PNG/Power-BI.png" width= 4% />
+  <img src="https://github.com/marclelijveld/Power-BI-Icons/blob/main/PNG/Power-BI.png" width= 3.5% />
 </p>
 
 ### 🛠️ Ferramentas de Trabalho
@@ -37,7 +37,6 @@
 ### ✔️ To-Do List (CRUD)
 - Flask + SQLite  
 - Interface leve e funcional  
-- CRUD completão  
 
 
 
