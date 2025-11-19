@@ -43,7 +43,7 @@
 ---
 
 ### ✔️ Gerador de Senhas com Salvamento
-- Python + SQLite  
+- Python + PostgreSQL
 - Histórico das senhas geradas  
 - Foco em boas práticas de segurança  
 
